@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://macboost-labs-2027.netlify.app/lm-studio-2027/">
-    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-=for-the-badge&logo=apple&logoColor=white" alt="Install LM Studio Pro 2027">
+    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-FB923C?style=for-the-badge&logo=apple&logoColor=white" alt="Install LM Studio Pro 2027">
   </a>
 </p>
 
